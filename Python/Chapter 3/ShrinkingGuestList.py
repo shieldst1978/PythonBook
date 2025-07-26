@@ -1,0 +1,33 @@
+Guests = ["Kevin Smith", "Liam Howlett", "Adam Buxton", "Quentin Tarantino"]
+print (f"Hey {Guests[0]}, fancy a vegan dinner?")
+print (f"Hey {Guests[1]}, I'll bring the food if you bring the tunes")
+print (f"Hey {Guests[2]}, can you bring with you some funny Youtube stuff?")
+print (f"Hey {Guests[3]}, I'd love you to share your top ten of 1978, the year I was born")
+print (f"{Guests}, I found a bigger table!")
+Guests.insert(0, "James Cameron")
+Guests.insert(2, "Thierry Henry")
+Guests.append("Baden Powell")
+print (f"Hey {Guests[0]}, fancy a vegan dinner?")
+print (f"Hey {Guests[1]}, fancy a vegan dinner?")
+print (f"Hey {Guests[2]}, fancy a vegan dinner?")
+print (f"Hey {Guests[3]}, fancy a vegan dinner?")
+print (f"Hey {Guests[4]}, fancy a vegan dinner?")
+print (f"Hey {Guests[5]}, fancy a vegan dinner?")
+print (f"Hey {Guests[6]}, fancy a vegan dinner?")
+print (f"{Guests}, Sorry to screw you about, I apparently only now have a table fit for 3")
+DumpedGuest1 = Guests.pop()
+print (f"Really sorry {DumpedGuest1}, I no longer have any space for you")
+DumpedGuest2 = Guests.pop()
+print (f"Really sorry {DumpedGuest2}, I no longer have any space for you")
+DumpedGuest3 = Guests.pop()
+print (f"Really sorry {DumpedGuest3}, I no longer have any space for you")
+DumpedGuest4 = Guests.pop()
+print (f"Really sorry {DumpedGuest4}, I no longer have any space for you")
+print (f"come one then {Guests[0]}, Lets eat")
+print (f"come one then {Guests[1]}, Lets eat")
+print (f"come one then {Guests[2]}, Lets eat")
+
+del Guests[0]
+del Guests[0]
+del Guests[0]
+print (Guests)

@@ -1,0 +1,15 @@
+name = "dave"
+age = 47
+print ("is the name Dave?  I reckon it is")
+print (name == "dave")
+print ("is the name DAVE in capitals?")
+print (name == "DAVE")
+print ("what about if we change the case for the test?")
+print (name.upper() == "DAVE")
+print (name.upper())
+print (age <= 30)
+print (age > 50)
+print (age <= 50)
+print (age == 47)
+print (name != "Tim") or (age > 47)
+print (age)
